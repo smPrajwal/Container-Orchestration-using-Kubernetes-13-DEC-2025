@@ -6,5 +6,5 @@ metadata:
     app: web
 spec:
   containers:
-  - name: nginx-container
+  - name: nginx-container-new
     image: nginx
